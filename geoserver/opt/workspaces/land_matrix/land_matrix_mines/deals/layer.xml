@@ -1,0 +1,22 @@
+<layer>
+  <name>deals</name>
+  <id>LayerInfoImpl-1199e589:1a21c6afbbf:-7ffc</id>
+  <type>VECTOR</type>
+  <defaultStyle>
+    <id>StyleInfoImpl-1199e589:1a21c6afbbf:-7fef</id>
+  </defaultStyle>
+  <styles class="linked-hash-set">
+    <style>
+      <id>StyleInfoImpl-1199e589:1a21c6afbbf:-7fef</id>
+    </style>
+  </styles>
+  <resource class="featureType">
+    <id>FeatureTypeInfoImpl-1199e589:1a21c6afbbf:-7ffd</id>
+  </resource>
+  <attribution>
+    <logoWidth>0</logoWidth>
+    <logoHeight>0</logoHeight>
+  </attribution>
+  <dateCreated>2026-11-27 09:59:47.183 UTC</dateCreated>
+  <dateModified>2026-11-27 10:13:33.539 UTC</dateModified>
+</layer>
